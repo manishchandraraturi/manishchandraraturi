@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T23:14:42.135Z",
+  "fetchedAt": "2026-11-29T23:37:29.053Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
@@ -13,43 +13,43 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 4264098,
-      "percentage": 35.24
+      "size": 4298046,
+      "percentage": 35.41
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 2556022,
-      "percentage": 21.12
+      "percentage": 21.06
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "size": 1789561,
-      "percentage": 14.79
+      "percentage": 14.74
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 13.1
+      "percentage": 13.06
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 905172,
+      "size": 908179,
       "percentage": 7.48
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 607140,
-      "percentage": 5.02
+      "percentage": 5
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 325899,
+      "size": 325922,
       "percentage": 2.69
     },
     {
@@ -103,18 +103,90 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-11-28T20:45:07Z",
+      "pushedAt": "2026-11-29T21:08:58Z",
       "primaryLanguage": null,
       "languages": []
     },
     {
-      "name": "dawaisaathi",
+      "name": "ICPilot",
       "description": null,
+      "url": "https://github.com/manishchandraraturi/ICPilot",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-11-29T14:41:14Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 33948,
+          "percentage": 97.29
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 921,
+          "percentage": 2.64
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 23,
+          "percentage": 0.07
+        }
+      ]
+    },
+    {
+      "name": "Tola",
+      "description": "Tola: Dual-signed digital gold job-work ledger.",
+      "url": "https://github.com/manishchandraraturi/Tola",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-11-29T05:50:16Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 748192,
+          "percentage": 92.93
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 41291,
+          "percentage": 5.13
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 10313,
+          "percentage": 1.28
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 5276,
+          "percentage": 0.66
+        }
+      ]
+    },
+    {
+      "name": "dawaisaathi",
+      "description": "Voice-first medicine reminder for elders in India. Speaks Hindi, Kannada and English, listens, logs doses and alerts family. Prototype: call simulated in browser. Run: docker compose up",
       "url": "https://github.com/manishchandraraturi/dawaisaathi",
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-11-28T16:45:11Z",
+      "pushedAt": "2026-11-29T05:32:35Z",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -123,14 +195,14 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 259105,
-          "percentage": 84.97
+          "size": 261191,
+          "percentage": 85.07
         },
         {
           "name": "CSS",
           "color": "#663399",
           "size": 42734,
-          "percentage": 14.01
+          "percentage": 13.92
         },
         {
           "name": "HTML",
@@ -153,7 +225,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-11-28T13:09:11Z",
+      "pushedAt": "2026-11-28T23:14:46Z",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -213,45 +285,6 @@
       ]
     },
     {
-      "name": "Tola",
-      "description": "Tola: Dual-signed digital gold job-work ledger.",
-      "url": "https://github.com/manishchandraraturi/Tola",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-11-27T08:53:49Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 748192,
-          "percentage": 92.93
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "size": 41291,
-          "percentage": 5.13
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "size": 10313,
-          "percentage": 1.28
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 5276,
-          "percentage": 0.66
-        }
-      ]
-    },
-    {
       "name": "sakshi",
       "description": "SAKSHI: Skills, witnessed.",
       "url": "https://github.com/manishchandraraturi/sakshi",
@@ -301,17 +334,6 @@
           "percentage": 0.02
         }
       ]
-    },
-    {
-      "name": "ICPilot",
-      "description": null,
-      "url": "https://github.com/manishchandraraturi/ICPilot",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-11-24T18:06:52Z",
-      "primaryLanguage": null,
-      "languages": []
     },
     {
       "name": "first-contributions",
@@ -907,15 +929,15 @@
     }
   ],
   "contributions": {
-    "totalContributions": 249,
-    "totalCommitContributions": 222,
+    "totalContributions": 255,
+    "totalCommitContributions": 228,
     "totalIssueContributions": 0,
     "totalPullRequestContributions": 2,
     "totalPullRequestReviewContributions": 0,
     "totalRepositoryContributions": 25,
     "restrictedContributionsCount": 0,
-    "activeDays": 71,
-    "longestStreak": 63,
+    "activeDays": 72,
+    "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
       "count": 58
@@ -3681,10 +3703,17 @@
         "contributionDays": [
           {
             "date": "2026-11-29",
+            "contributionCount": 6,
+            "contributionLevel": "THIRD_QUARTILE",
+            "color": "#30a14e",
+            "weekday": 0
+          },
+          {
+            "date": "2026-11-30",
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "color": "#ebedf0",
-            "weekday": 0
+            "weekday": 1
           }
         ]
       }
@@ -6240,10 +6269,17 @@
       },
       {
         "date": "2026-11-29",
+        "contributionCount": 6,
+        "contributionLevel": "THIRD_QUARTILE",
+        "color": "#30a14e",
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-30",
         "contributionCount": 0,
         "contributionLevel": "NONE",
         "color": "#ebedf0",
-        "weekday": 0
+        "weekday": 1
       }
     ]
   }
