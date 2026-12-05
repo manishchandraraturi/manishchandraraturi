@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T00:31:41.727Z",
+  "fetchedAt": "2026-12-05T23:43:56.852Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
@@ -13,50 +13,50 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 5315590,
-      "percentage": 40.27
+      "size": 5870116,
+      "percentage": 42.64
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 2556022,
-      "percentage": 19.36
+      "percentage": 18.57
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "size": 1789561,
-      "percentage": 13.56
+      "percentage": 13
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 12.01
+      "percentage": 11.52
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 940611,
-      "percentage": 7.13
+      "size": 950771,
+      "percentage": 6.91
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 607140,
-      "percentage": 4.6
+      "percentage": 4.41
     },
     {
       "name": "CSS",
       "color": "#663399",
       "size": 333058,
-      "percentage": 2.52
+      "percentage": 2.42
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "size": 45005,
-      "percentage": 0.34
+      "percentage": 0.33
     },
     {
       "name": "PLpgSQL",
@@ -93,6 +93,12 @@
       "color": "#7e858d",
       "size": 704,
       "percentage": 0.01
+    },
+    {
+      "name": "Cypher",
+      "color": "#34c0eb",
+      "size": 686,
+      "percentage": 0
     }
   ],
   "repositories": [
@@ -103,48 +109,9 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-04T21:22:22Z",
+      "pushedAt": "2026-12-05T21:08:12Z",
       "primaryLanguage": null,
       "languages": []
-    },
-    {
-      "name": "Tola",
-      "description": "Tola: Dual-signed digital gold job-work ledger.",
-      "url": "https://github.com/manishchandraraturi/Tola",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-04T15:27:10Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 1101429,
-          "percentage": 92.54
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "size": 41291,
-          "percentage": 3.47
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 37136,
-          "percentage": 3.12
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "size": 10313,
-          "percentage": 0.87
-        }
-      ]
     },
     {
       "name": "ICPilot",
@@ -153,7 +120,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-04T15:07:01Z",
+      "pushedAt": "2026-12-05T16:11:23Z",
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
@@ -162,26 +129,71 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "size": 698255,
-          "percentage": 97.87
+          "size": 1112558,
+          "percentage": 98.59
         },
         {
           "name": "CSS",
           "color": "#663399",
           "size": 7159,
-          "percentage": 1
+          "percentage": 0.63
         },
         {
           "name": "PLpgSQL",
           "color": "#336790",
           "size": 6551,
-          "percentage": 0.92
+          "percentage": 0.58
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
           "size": 1493,
-          "percentage": 0.21
+          "percentage": 0.13
+        },
+        {
+          "name": "Cypher",
+          "color": "#34c0eb",
+          "size": 686,
+          "percentage": 0.06
+        }
+      ]
+    },
+    {
+      "name": "Tola",
+      "description": "Tola: Dual-signed digital gold job-work ledger.",
+      "url": "https://github.com/manishchandraraturi/Tola",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-05T15:58:27Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 1241652,
+          "percentage": 92.62
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 47296,
+          "percentage": 3.53
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 41291,
+          "percentage": 3.08
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 10313,
+          "percentage": 0.77
         }
       ]
     },
@@ -192,7 +204,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-03T19:14:37Z",
+      "pushedAt": "2026-12-05T00:31:44Z",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -935,73 +947,20 @@
     }
   ],
   "contributions": {
-    "totalContributions": 360,
-    "totalCommitContributions": 331,
+    "totalContributions": 403,
+    "totalCommitContributions": 374,
     "totalIssueContributions": 0,
     "totalPullRequestContributions": 4,
     "totalPullRequestReviewContributions": 0,
     "totalRepositoryContributions": 25,
     "restrictedContributionsCount": 0,
-    "activeDays": 76,
+    "activeDays": 77,
     "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
       "count": 71
     },
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "date": "2025-11-30",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 0
-          },
-          {
-            "date": "2025-12-01",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 1
-          },
-          {
-            "date": "2025-12-02",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 2
-          },
-          {
-            "date": "2025-12-03",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 3
-          },
-          {
-            "date": "2025-12-04",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 4
-          },
-          {
-            "date": "2025-12-05",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 5
-          },
-          {
-            "date": "2025-12-06",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
-            "weekday": 6
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -3307,8 +3266,8 @@
           {
             "date": "2026-10-07",
             "contributionCount": 9,
-            "contributionLevel": "SECOND_QUARTILE",
-            "color": "#40c463",
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
             "weekday": 3
           },
           {
@@ -3678,8 +3637,8 @@
           {
             "date": "2026-11-25",
             "contributionCount": 21,
-            "contributionLevel": "THIRD_QUARTILE",
-            "color": "#30a14e",
+            "contributionLevel": "SECOND_QUARTILE",
+            "color": "#40c463",
             "weekday": 3
           },
           {
@@ -3710,8 +3669,8 @@
           {
             "date": "2026-11-29",
             "contributionCount": 19,
-            "contributionLevel": "THIRD_QUARTILE",
-            "color": "#30a14e",
+            "contributionLevel": "SECOND_QUARTILE",
+            "color": "#40c463",
             "weekday": 0
           },
           {
@@ -3724,8 +3683,8 @@
           {
             "date": "2026-12-01",
             "contributionCount": 9,
-            "contributionLevel": "SECOND_QUARTILE",
-            "color": "#40c463",
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
             "weekday": 2
           },
           {
@@ -3751,64 +3710,26 @@
           },
           {
             "date": "2026-12-05",
+            "contributionCount": 43,
+            "contributionLevel": "FOURTH_QUARTILE",
+            "color": "#216e39",
+            "weekday": 6
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "date": "2026-12-06",
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "color": "#ebedf0",
-            "weekday": 6
+            "weekday": 0
           }
         ]
       }
     ],
     "days": [
-      {
-        "date": "2025-11-30",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-01",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-02",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-03",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-04",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-05",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-06",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
-        "weekday": 6
-      },
       {
         "date": "2025-12-07",
         "contributionCount": 0,
@@ -5940,8 +5861,8 @@
       {
         "date": "2026-10-07",
         "contributionCount": 9,
-        "contributionLevel": "SECOND_QUARTILE",
-        "color": "#40c463",
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
         "weekday": 3
       },
       {
@@ -6283,8 +6204,8 @@
       {
         "date": "2026-11-25",
         "contributionCount": 21,
-        "contributionLevel": "THIRD_QUARTILE",
-        "color": "#30a14e",
+        "contributionLevel": "SECOND_QUARTILE",
+        "color": "#40c463",
         "weekday": 3
       },
       {
@@ -6311,8 +6232,8 @@
       {
         "date": "2026-11-29",
         "contributionCount": 19,
-        "contributionLevel": "THIRD_QUARTILE",
-        "color": "#30a14e",
+        "contributionLevel": "SECOND_QUARTILE",
+        "color": "#40c463",
         "weekday": 0
       },
       {
@@ -6325,8 +6246,8 @@
       {
         "date": "2026-12-01",
         "contributionCount": 9,
-        "contributionLevel": "SECOND_QUARTILE",
-        "color": "#40c463",
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
         "weekday": 2
       },
       {
@@ -6352,10 +6273,17 @@
       },
       {
         "date": "2026-12-05",
+        "contributionCount": 43,
+        "contributionLevel": "FOURTH_QUARTILE",
+        "color": "#216e39",
+        "weekday": 6
+      },
+      {
+        "date": "2026-12-06",
         "contributionCount": 0,
         "contributionLevel": "NONE",
         "color": "#ebedf0",
-        "weekday": 6
+        "weekday": 0
       }
     ]
   }
