@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-05T23:43:56.852Z",
+  "fetchedAt": "2026-12-06T23:49:55.701Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
     "bio": "",
     "avatarUrl": "https://avatars.githubusercontent.com/u/232014391?u=9a3eaf2945f900e382221b8852ba000020f15faa&v=4",
     "followers": 1,
-    "publicRepos": 25,
+    "publicRepos": 26,
     "totalStars": 1
   },
   "languages": [
@@ -109,9 +109,41 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-05T21:08:12Z",
+      "pushedAt": "2026-12-06T21:05:05Z",
       "primaryLanguage": null,
       "languages": []
+    },
+    {
+      "name": "Mukti",
+      "description": "Undertrial Release Radar",
+      "url": "https://github.com/manishchandraraturi/Mukti",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-06T13:14:31Z",
+      "primaryLanguage": null,
+      "languages": []
+    },
+    {
+      "name": "manishchandraraturi",
+      "description": null,
+      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-05T23:44:01Z",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 156428,
+          "percentage": 100
+        }
+      ]
     },
     {
       "name": "ICPilot",
@@ -194,27 +226,6 @@
           "color": "#663399",
           "size": 10313,
           "percentage": 0.77
-        }
-      ]
-    },
-    {
-      "name": "manishchandraraturi",
-      "description": null,
-      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-05T00:31:44Z",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 156428,
-          "percentage": 100
         }
       ]
     },
@@ -947,14 +958,14 @@
     }
   ],
   "contributions": {
-    "totalContributions": 403,
-    "totalCommitContributions": 374,
+    "totalContributions": 405,
+    "totalCommitContributions": 375,
     "totalIssueContributions": 0,
     "totalPullRequestContributions": 4,
     "totalPullRequestReviewContributions": 0,
-    "totalRepositoryContributions": 25,
+    "totalRepositoryContributions": 26,
     "restrictedContributionsCount": 0,
-    "activeDays": 77,
+    "activeDays": 78,
     "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
@@ -3721,10 +3732,17 @@
         "contributionDays": [
           {
             "date": "2026-12-06",
+            "contributionCount": 2,
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
+            "weekday": 0
+          },
+          {
+            "date": "2026-12-07",
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "color": "#ebedf0",
-            "weekday": 0
+            "weekday": 1
           }
         ]
       }
@@ -6280,10 +6298,17 @@
       },
       {
         "date": "2026-12-06",
+        "contributionCount": 2,
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-07",
         "contributionCount": 0,
         "contributionLevel": "NONE",
         "color": "#ebedf0",
-        "weekday": 0
+        "weekday": 1
       }
     ]
   }
