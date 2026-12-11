@@ -1,62 +1,62 @@
 {
-  "fetchedAt": "2026-12-10T07:18:28.677Z",
+  "fetchedAt": "2026-12-11T08:49:15.037Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
     "bio": "",
     "avatarUrl": "https://avatars.githubusercontent.com/u/232014391?u=9a3eaf2945f900e382221b8852ba000020f15faa&v=4",
     "followers": 1,
-    "publicRepos": 26,
+    "publicRepos": 27,
     "totalStars": 1
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 5870116,
-      "percentage": 42.64
+      "size": 5877193,
+      "percentage": 40.99
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 2556022,
-      "percentage": 18.57
+      "percentage": 17.83
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
-      "size": 1789561,
-      "percentage": 13
+      "size": 2354875,
+      "percentage": 16.42
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 11.52
+      "percentage": 11.06
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 950771,
-      "percentage": 6.91
+      "percentage": 6.63
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 607140,
-      "percentage": 4.41
+      "percentage": 4.23
     },
     {
       "name": "CSS",
       "color": "#663399",
       "size": 333058,
-      "percentage": 2.42
+      "percentage": 2.32
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "size": 45005,
-      "percentage": 0.33
+      "percentage": 0.31
     },
     {
       "name": "PLpgSQL",
@@ -92,7 +92,7 @@
       "name": "Mako",
       "color": "#7e858d",
       "size": 704,
-      "percentage": 0.01
+      "percentage": 0
     },
     {
       "name": "Cypher",
@@ -103,15 +103,86 @@
   ],
   "repositories": [
     {
+      "name": "Mukti",
+      "description": "Undertrial Release Radar",
+      "url": "https://github.com/manishchandraraturi/Mukti",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-11T07:47:18Z",
+      "primaryLanguage": null,
+      "languages": []
+    },
+    {
       "name": "github-activity",
       "description": null,
       "url": "https://github.com/manishchandraraturi/github-activity",
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-10T03:56:26Z",
+      "pushedAt": "2026-12-11T06:24:08Z",
       "primaryLanguage": null,
       "languages": []
+    },
+    {
+      "name": "Tola",
+      "description": "Tola: Dual-signed digital gold job-work ledger.",
+      "url": "https://github.com/manishchandraraturi/Tola",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-10T18:15:50Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 1248729,
+          "percentage": 92.66
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 47296,
+          "percentage": 3.51
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 41291,
+          "percentage": 3.06
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 10313,
+          "percentage": 0.77
+        }
+      ]
+    },
+    {
+      "name": "elevate-labs-task1-data-preprocessing-",
+      "description": null,
+      "url": "https://github.com/manishchandraraturi/elevate-labs-task1-data-preprocessing-",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-10T15:26:46Z",
+      "primaryLanguage": {
+        "name": "Jupyter Notebook",
+        "color": "#DA5B0B"
+      },
+      "languages": [
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "size": 565314,
+          "percentage": 100
+        }
+      ]
     },
     {
       "name": "manishchandraraturi",
@@ -120,7 +191,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-09T03:09:09Z",
+      "pushedAt": "2026-12-10T07:18:33Z",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -133,17 +204,6 @@
           "percentage": 100
         }
       ]
-    },
-    {
-      "name": "Mukti",
-      "description": "Undertrial Release Radar",
-      "url": "https://github.com/manishchandraraturi/Mukti",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-06T13:14:31Z",
-      "primaryLanguage": null,
-      "languages": []
     },
     {
       "name": "ICPilot",
@@ -187,45 +247,6 @@
           "color": "#34c0eb",
           "size": 686,
           "percentage": 0.06
-        }
-      ]
-    },
-    {
-      "name": "Tola",
-      "description": "Tola: Dual-signed digital gold job-work ledger.",
-      "url": "https://github.com/manishchandraraturi/Tola",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-05T15:58:27Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 1241652,
-          "percentage": 92.62
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 47296,
-          "percentage": 3.53
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "size": 41291,
-          "percentage": 3.08
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "size": 10313,
-          "percentage": 0.77
         }
       ]
     },
@@ -958,14 +979,14 @@
     }
   ],
   "contributions": {
-    "totalContributions": 405,
-    "totalCommitContributions": 375,
+    "totalContributions": 412,
+    "totalCommitContributions": 381,
     "totalIssueContributions": 0,
     "totalPullRequestContributions": 4,
     "totalPullRequestReviewContributions": 0,
-    "totalRepositoryContributions": 26,
+    "totalRepositoryContributions": 27,
     "restrictedContributionsCount": 0,
-    "activeDays": 78,
+    "activeDays": 79,
     "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
@@ -3732,7 +3753,7 @@
         "contributionDays": [
           {
             "date": "2026-12-06",
-            "contributionCount": 2,
+            "contributionCount": 3,
             "contributionLevel": "FIRST_QUARTILE",
             "color": "#9be9a8",
             "weekday": 0
@@ -3760,10 +3781,17 @@
           },
           {
             "date": "2026-12-10",
+            "contributionCount": 6,
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
+            "weekday": 4
+          },
+          {
+            "date": "2026-12-11",
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "color": "#ebedf0",
-            "weekday": 4
+            "weekday": 5
           }
         ]
       }
@@ -6319,7 +6347,7 @@
       },
       {
         "date": "2026-12-06",
-        "contributionCount": 2,
+        "contributionCount": 3,
         "contributionLevel": "FIRST_QUARTILE",
         "color": "#9be9a8",
         "weekday": 0
@@ -6347,10 +6375,17 @@
       },
       {
         "date": "2026-12-10",
+        "contributionCount": 6,
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-11",
         "contributionCount": 0,
         "contributionLevel": "NONE",
         "color": "#ebedf0",
-        "weekday": 4
+        "weekday": 5
       }
     ]
   }

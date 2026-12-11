@@ -200,8 +200,8 @@
         <g class="planet-counter-0">
           <rect x="-58.4" y="-52.0" width="24.0" height="15" rx="5" fill="#070d1f" fill-opacity="0.92" stroke="#3178c6" stroke-width="1.1"/>
           <text x="-46.4" y="-41.0" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#8eb5e0">TS</text>
-          <text x="-28.4" y="-41.0" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">TypeScript 43%</text>
-          <text x="-28.4" y="-41.0" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript 43%</text>
+          <text x="-28.4" y="-41.0" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">TypeScript 41%</text>
+          <text x="-28.4" y="-41.0" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">TypeScript 41%</text>
         </g>
       </g>
     </g>
@@ -233,25 +233,27 @@
         <g class="planet-counter-1">
           <rect x="-46.0" y="39.3" width="24.0" height="15" rx="5" fill="#070d1f" fill-opacity="0.92" stroke="#14b8a6" stroke-width="1.1"/>
           <text x="-34.0" y="50.3" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#7ed8ce">PY</text>
-          <text x="-16.0" y="50.3" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Python 19%</text>
-          <text x="-16.0" y="50.3" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Python 19%</text>
+          <text x="-16.0" y="50.3" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Python 18%</text>
+          <text x="-16.0" y="50.3" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Python 18%</text>
         </g>
       </g>
     </g>
     <g class="planet-orbit-2">
       <g transform="translate(582.3, 386.7)">
-        <circle cx="0" cy="0" r="23.0" fill="none" stroke="#f97316" stroke-opacity="0.22" stroke-width="0.7"/>
-        <circle cx="0" cy="0" r="23.1" fill="#f97316" opacity="0.22" filter="url(#blur-glow)"/>
-        <circle cx="0" cy="0" r="14" fill="url(#planet-grad-2)" stroke="#fba468" stroke-opacity="0.45" stroke-width="0.7"/>
-        <ellipse cx="-4.5" cy="-4.8" rx="3.9" ry="2.2" transform="rotate(-32 -4.5 -4.8)" fill="#ffffff" opacity="0.48"/>
+        <circle cx="0" cy="0" r="23.9" fill="none" stroke="#f97316" stroke-opacity="0.22" stroke-width="0.7"/>
+        <circle cx="0" cy="0" r="24.6" fill="#f97316" opacity="0.22" filter="url(#blur-glow)"/>
+        <circle cx="0" cy="0" r="14.9" fill="url(#planet-grad-2)" stroke="#fba468" stroke-opacity="0.45" stroke-width="0.7"/>
+        <ellipse cx="-4.8" cy="-5.1" rx="4.2" ry="2.4" transform="rotate(-32 -4.8 -5.1)" fill="#ffffff" opacity="0.48"/>
         <g class="moon-orbit" style="animation-duration: 7.0s">
-            <circle cx="3.9" cy="22.7" r="2.35" fill="#fdcead" stroke="#060c1f" stroke-width="0.45"/>
+            <circle cx="4.1" cy="23.6" r="2.70" fill="#fdcead" stroke="#060c1f" stroke-width="0.45"/>
+          </g><g class="moon-orbit" style="animation-duration: 9.4s">
+            <circle cx="-4.1" cy="-23.6" r="2.35" fill="#fdcead" stroke="#060c1f" stroke-width="0.45"/>
           </g>
         <g class="planet-counter-2">
-          <rect x="-87.0" y="31.0" width="44.0" height="15" rx="5" fill="#070d1f" fill-opacity="0.92" stroke="#f97316" stroke-width="1.1"/>
-          <text x="-65.0" y="42.0" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#fcb27f">IPYNB</text>
-          <text x="-37.0" y="42.0" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Jupyter Notebook 13%</text>
-          <text x="-37.0" y="42.0" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Jupyter Notebook 13%</text>
+          <rect x="-87.0" y="31.9" width="44.0" height="15" rx="5" fill="#070d1f" fill-opacity="0.92" stroke="#f97316" stroke-width="1.1"/>
+          <text x="-65.0" y="42.9" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#fcb27f">IPYNB</text>
+          <text x="-37.0" y="42.9" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Jupyter Notebook 16%</text>
+          <text x="-37.0" y="42.9" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Jupyter Notebook 16%</text>
         </g>
       </g>
     </g>
@@ -267,8 +269,8 @@
         <g class="planet-counter-3">
           <rect x="-46.0" y="30.6" width="24.0" height="15" rx="5" fill="#070d1f" fill-opacity="0.92" stroke="#a97bff" stroke-width="1.1"/>
           <text x="-34.0" y="41.6" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#d0b6ff">KT</text>
-          <text x="-16.0" y="41.6" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Kotlin 12%</text>
-          <text x="-16.0" y="41.6" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Kotlin 12%</text>
+          <text x="-16.0" y="41.6" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Kotlin 11%</text>
+          <text x="-16.0" y="41.6" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e2e8f0">Kotlin 11%</text>
         </g>
       </g>
     </g>
@@ -324,8 +326,8 @@
           <circle cx="0" cy="0" r="3.1" fill="#67e8f9"/>
           <circle cx="0" cy="0" r="1.5" fill="#ffffff"/>
           <g transform="rotate(-22)">
-            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">github-activity</text>
-            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">github-activity</text>
+            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Mukti</text>
+            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">Mukti</text>
           </g>
         </g>
       </g>
@@ -337,8 +339,8 @@
           <circle cx="0" cy="0" r="3.1" fill="#bae6fd"/>
           <circle cx="0" cy="0" r="1.5" fill="#ffffff"/>
           <g transform="rotate(-198)">
-            <text x="-12" y="-7" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">manishchandraraturi</text>
-            <text x="-12" y="-7" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">manishchandraraturi</text>
+            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">github-activity</text>
+            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">github-activity</text>
           </g>
         </g>
       </g>
@@ -350,8 +352,8 @@
           <circle cx="0" cy="0" r="3.1" fill="#fde68a"/>
           <circle cx="0" cy="0" r="1.5" fill="#ffffff"/>
           <g transform="rotate(24)">
-            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Mukti</text>
-            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">Mukti</text>
+            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">Tola</text>
+            <text x="12" y="-7" text-anchor="start" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">Tola</text>
           </g>
         </g>
       </g>
@@ -363,8 +365,8 @@
           <circle cx="0" cy="0" r="3.1" fill="#a5f3fc"/>
           <circle cx="0" cy="0" r="1.5" fill="#ffffff"/>
           <g transform="rotate(-142)">
-            <text x="-12" y="-7" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">ICPilot</text>
-            <text x="-12" y="-7" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">ICPilot</text>
+            <text x="-12" y="-7" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#040814" stroke="#040814" stroke-width="3.2" stroke-linejoin="round" opacity="0.9">elevate-labs-task1-data-preprocessing-</text>
+            <text x="-12" y="-7" text-anchor="end" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bae6fd">elevate-labs-task1-data-preprocessing-</text>
           </g>
         </g>
       </g></g>
