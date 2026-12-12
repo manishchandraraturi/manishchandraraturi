@@ -1,56 +1,56 @@
 {
-  "fetchedAt": "2026-12-11T08:49:15.037Z",
+  "fetchedAt": "2026-12-12T09:04:35.547Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
     "bio": "",
     "avatarUrl": "https://avatars.githubusercontent.com/u/232014391?u=9a3eaf2945f900e382221b8852ba000020f15faa&v=4",
     "followers": 1,
-    "publicRepos": 27,
+    "publicRepos": 28,
     "totalStars": 1
   },
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 5877193,
-      "percentage": 40.99
+      "size": 6067708,
+      "percentage": 41.47
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 2556022,
-      "percentage": 17.83
+      "size": 2639909,
+      "percentage": 18.04
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "size": 2354875,
-      "percentage": 16.42
+      "percentage": 16.09
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 11.06
+      "percentage": 10.83
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 950771,
-      "percentage": 6.63
+      "size": 964419,
+      "percentage": 6.59
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 607140,
-      "percentage": 4.23
+      "size": 607471,
+      "percentage": 4.15
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 333058,
-      "percentage": 2.32
+      "size": 336273,
+      "percentage": 2.3
     },
     {
       "name": "Shell",
@@ -62,18 +62,18 @@
       "name": "PLpgSQL",
       "color": "#336790",
       "size": 13856,
-      "percentage": 0.1
+      "percentage": 0.09
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "size": 6096,
+      "percentage": 0.04
     },
     {
       "name": "PowerShell",
       "color": "#012456",
       "size": 5399,
-      "percentage": 0.04
-    },
-    {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "size": 5395,
       "percentage": 0.04
     },
     {
@@ -103,15 +103,37 @@
   ],
   "repositories": [
     {
-      "name": "Mukti",
-      "description": "Undertrial Release Radar",
-      "url": "https://github.com/manishchandraraturi/Mukti",
+      "name": "arth",
+      "description": null,
+      "url": "https://github.com/manishchandraraturi/arth",
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-11T07:47:18Z",
-      "primaryLanguage": null,
-      "languages": []
+      "pushedAt": "2026-12-12T08:58:57Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 18989,
+          "percentage": 95.22
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 488,
+          "percentage": 2.45
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 465,
+          "percentage": 2.33
+        }
+      ]
     },
     {
       "name": "github-activity",
@@ -120,7 +142,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-11T06:24:08Z",
+      "pushedAt": "2026-12-12T06:21:26Z",
       "primaryLanguage": null,
       "languages": []
     },
@@ -131,7 +153,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-10T18:15:50Z",
+      "pushedAt": "2026-12-11T15:15:25Z",
       "primaryLanguage": {
         "name": "TypeScript",
         "color": "#3178c6"
@@ -140,33 +162,105 @@
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "size": 1248729,
-          "percentage": 92.66
+          "size": 1357133,
+          "percentage": 92.42
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 47296,
-          "percentage": 3.51
+          "size": 59630,
+          "percentage": 4.06
         },
         {
           "name": "Shell",
           "color": "#89e051",
           "size": 41291,
-          "percentage": 3.06
+          "percentage": 2.81
         },
         {
           "name": "CSS",
           "color": "#663399",
           "size": 10313,
-          "percentage": 0.77
+          "percentage": 0.7
         }
       ]
     },
     {
-      "name": "elevate-labs-task1-data-preprocessing-",
+      "name": "Mukti",
+      "description": "Undertrial Release Radar",
+      "url": "https://github.com/manishchandraraturi/Mukti",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-11T14:08:17Z",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 83887,
+          "percentage": 55.33
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 63122,
+          "percentage": 41.63
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 2727,
+          "percentage": 1.8
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 849,
+          "percentage": 0.56
+        },
+        {
+          "name": "Dockerfile",
+          "color": "#384d54",
+          "size": 701,
+          "percentage": 0.46
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "size": 331,
+          "percentage": 0.22
+        }
+      ]
+    },
+    {
+      "name": "manishchandraraturi",
       "description": null,
-      "url": "https://github.com/manishchandraraturi/elevate-labs-task1-data-preprocessing-",
+      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-11T08:49:19Z",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 156428,
+          "percentage": 100
+        }
+      ]
+    },
+    {
+      "name": "elevate-labs-task1-data-preprocessing",
+      "description": "Titanic data cleaning & preprocessing: title-based imputation, outlier capping, leakage-free scaling",
+      "url": "https://github.com/manishchandraraturi/elevate-labs-task1-data-preprocessing",
       "stars": 0,
       "forks": 0,
       "isFork": false,
@@ -180,27 +274,6 @@
           "name": "Jupyter Notebook",
           "color": "#DA5B0B",
           "size": 565314,
-          "percentage": 100
-        }
-      ]
-    },
-    {
-      "name": "manishchandraraturi",
-      "description": null,
-      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-10T07:18:33Z",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 156428,
           "percentage": 100
         }
       ]
@@ -979,14 +1052,14 @@
     }
   ],
   "contributions": {
-    "totalContributions": 412,
-    "totalCommitContributions": 381,
+    "totalContributions": 439,
+    "totalCommitContributions": 401,
     "totalIssueContributions": 0,
-    "totalPullRequestContributions": 4,
+    "totalPullRequestContributions": 10,
     "totalPullRequestReviewContributions": 0,
-    "totalRepositoryContributions": 27,
+    "totalRepositoryContributions": 28,
     "restrictedContributionsCount": 0,
-    "activeDays": 79,
+    "activeDays": 81,
     "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
@@ -3788,10 +3861,17 @@
           },
           {
             "date": "2026-12-11",
-            "contributionCount": 0,
-            "contributionLevel": "NONE",
-            "color": "#ebedf0",
+            "contributionCount": 26,
+            "contributionLevel": "THIRD_QUARTILE",
+            "color": "#30a14e",
             "weekday": 5
+          },
+          {
+            "date": "2026-12-12",
+            "contributionCount": 1,
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
+            "weekday": 6
           }
         ]
       }
@@ -6382,10 +6462,17 @@
       },
       {
         "date": "2026-12-11",
-        "contributionCount": 0,
-        "contributionLevel": "NONE",
-        "color": "#ebedf0",
+        "contributionCount": 26,
+        "contributionLevel": "THIRD_QUARTILE",
+        "color": "#30a14e",
         "weekday": 5
+      },
+      {
+        "date": "2026-12-12",
+        "contributionCount": 1,
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
+        "weekday": 6
       }
     ]
   }
