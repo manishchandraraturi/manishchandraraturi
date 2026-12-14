@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T07:16:23.953Z",
+  "fetchedAt": "2026-12-14T07:20:32.806Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
@@ -13,44 +13,44 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 6369671,
-      "percentage": 42.65
+      "size": 6383368,
+      "percentage": 42.52
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 2639909,
-      "percentage": 17.68
+      "size": 2703999,
+      "percentage": 18.01
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "size": 2354875,
-      "percentage": 15.77
+      "percentage": 15.68
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 10.61
+      "percentage": 10.56
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 964419,
-      "percentage": 6.46
+      "percentage": 6.42
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 607471,
-      "percentage": 4.07
+      "percentage": 4.05
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 338715,
-      "percentage": 2.27
+      "size": 339047,
+      "percentage": 2.26
     },
     {
       "name": "Shell",
@@ -109,7 +109,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-13T05:03:36Z",
+      "pushedAt": "2026-12-14T04:08:03Z",
       "primaryLanguage": null,
       "languages": []
     },
@@ -120,7 +120,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-12T20:01:08Z",
+      "pushedAt": "2026-12-14T00:56:17Z",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -129,38 +129,98 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "size": 83887,
-          "percentage": 55.33
+          "size": 147977,
+          "percentage": 68.6
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
           "size": 63122,
-          "percentage": 41.63
+          "percentage": 29.26
         },
         {
           "name": "CSS",
           "color": "#663399",
           "size": 2727,
-          "percentage": 1.8
+          "percentage": 1.26
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
           "size": 849,
-          "percentage": 0.56
+          "percentage": 0.39
         },
         {
           "name": "Dockerfile",
           "color": "#384d54",
           "size": 701,
-          "percentage": 0.46
+          "percentage": 0.32
         },
         {
           "name": "HTML",
           "color": "#e34c26",
           "size": 331,
-          "percentage": 0.22
+          "percentage": 0.15
+        }
+      ]
+    },
+    {
+      "name": "Tola",
+      "description": "Tola: Dual-signed digital gold job-work ledger.",
+      "url": "https://github.com/manishchandraraturi/Tola",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-13T15:29:58Z",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178c6"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "size": 1370830,
+          "percentage": 92.47
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 59630,
+          "percentage": 4.02
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 41291,
+          "percentage": 2.79
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "size": 10645,
+          "percentage": 0.72
+        }
+      ]
+    },
+    {
+      "name": "manishchandraraturi",
+      "description": null,
+      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-13T07:16:27Z",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 156428,
+          "percentage": 100
         }
       ]
     },
@@ -194,66 +254,6 @@
           "color": "#f1e05a",
           "size": 465,
           "percentage": 0.14
-        }
-      ]
-    },
-    {
-      "name": "manishchandraraturi",
-      "description": null,
-      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-12T09:04:39Z",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 156428,
-          "percentage": 100
-        }
-      ]
-    },
-    {
-      "name": "Tola",
-      "description": "Tola: Dual-signed digital gold job-work ledger.",
-      "url": "https://github.com/manishchandraraturi/Tola",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-11T15:15:25Z",
-      "primaryLanguage": {
-        "name": "TypeScript",
-        "color": "#3178c6"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "size": 1357133,
-          "percentage": 92.42
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 59630,
-          "percentage": 4.06
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "size": 41291,
-          "percentage": 2.81
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "size": 10313,
-          "percentage": 0.7
         }
       ]
     },
@@ -1052,10 +1052,10 @@
     }
   ],
   "contributions": {
-    "totalContributions": 486,
-    "totalCommitContributions": 447,
+    "totalContributions": 490,
+    "totalCommitContributions": 450,
     "totalIssueContributions": 0,
-    "totalPullRequestContributions": 10,
+    "totalPullRequestContributions": 11,
     "totalPullRequestReviewContributions": 0,
     "totalRepositoryContributions": 29,
     "restrictedContributionsCount": 0,
@@ -3826,10 +3826,17 @@
         "contributionDays": [
           {
             "date": "2026-12-13",
-            "contributionCount": 18,
-            "contributionLevel": "SECOND_QUARTILE",
-            "color": "#40c463",
+            "contributionCount": 22,
+            "contributionLevel": "THIRD_QUARTILE",
+            "color": "#30a14e",
             "weekday": 0
+          },
+          {
+            "date": "2026-12-14",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "color": "#ebedf0",
+            "weekday": 1
           }
         ]
       }
@@ -6385,10 +6392,17 @@
       },
       {
         "date": "2026-12-13",
-        "contributionCount": 18,
-        "contributionLevel": "SECOND_QUARTILE",
-        "color": "#40c463",
+        "contributionCount": 22,
+        "contributionLevel": "THIRD_QUARTILE",
+        "color": "#30a14e",
         "weekday": 0
+      },
+      {
+        "date": "2026-12-14",
+        "contributionCount": 0,
+        "contributionLevel": "NONE",
+        "color": "#ebedf0",
+        "weekday": 1
       }
     ]
   }
