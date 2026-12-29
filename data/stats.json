@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T01:25:34.822Z",
+  "fetchedAt": "2026-12-29T22:59:09.627Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
@@ -121,30 +121,9 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-28T23:11:44Z",
+      "pushedAt": "2026-12-29T20:37:30Z",
       "primaryLanguage": null,
       "languages": []
-    },
-    {
-      "name": "manishchandraraturi",
-      "description": null,
-      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
-      "stars": 0,
-      "forks": 0,
-      "isFork": false,
-      "pushedAt": "2026-12-27T21:48:21Z",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 156428,
-          "percentage": 100
-        }
-      ]
     },
     {
       "name": "Mukti",
@@ -153,7 +132,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-16T16:29:45Z",
+      "pushedAt": "2026-12-29T19:32:05Z",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -194,6 +173,27 @@
           "color": "#e34c26",
           "size": 331,
           "percentage": 0.12
+        }
+      ]
+    },
+    {
+      "name": "manishchandraraturi",
+      "description": null,
+      "url": "https://github.com/manishchandraraturi/manishchandraraturi",
+      "stars": 0,
+      "forks": 0,
+      "isFork": false,
+      "pushedAt": "2026-12-29T01:25:38Z",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 156428,
+          "percentage": 100
         }
       ]
     },
@@ -3895,6 +3895,13 @@
             "contributionLevel": "NONE",
             "color": "#ebedf0",
             "weekday": 2
+          },
+          {
+            "date": "2026-12-30",
+            "contributionCount": 0,
+            "contributionLevel": "NONE",
+            "color": "#ebedf0",
+            "weekday": 3
           }
         ]
       }
@@ -6468,6 +6475,13 @@
         "contributionLevel": "NONE",
         "color": "#ebedf0",
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "contributionCount": 0,
+        "contributionLevel": "NONE",
+        "color": "#ebedf0",
+        "weekday": 3
       }
     ]
   }
