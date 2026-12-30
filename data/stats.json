@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T22:59:09.627Z",
+  "fetchedAt": "2026-12-30T23:11:55.410Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
@@ -14,37 +14,37 @@
       "name": "TypeScript",
       "color": "#3178c6",
       "size": 6448319,
-      "percentage": 42.08
+      "percentage": 41.97
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 2771382,
-      "percentage": 18.09
+      "size": 2811067,
+      "percentage": 18.3
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "size": 2354875,
-      "percentage": 15.37
+      "percentage": 15.33
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 10.35
+      "percentage": 10.32
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 964419,
-      "percentage": 6.29
+      "percentage": 6.28
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 607471,
-      "percentage": 3.96
+      "percentage": 3.95
     },
     {
       "name": "CSS",
@@ -121,7 +121,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-29T20:37:30Z",
+      "pushedAt": "2026-12-30T20:03:17Z",
       "primaryLanguage": null,
       "languages": []
     },
@@ -132,7 +132,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-29T19:32:05Z",
+      "pushedAt": "2026-12-30T13:53:46Z",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -141,38 +141,38 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "size": 199442,
-          "percentage": 74.65
+          "size": 239127,
+          "percentage": 77.93
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
           "size": 63122,
-          "percentage": 23.63
+          "percentage": 20.57
         },
         {
           "name": "CSS",
           "color": "#663399",
           "size": 2727,
-          "percentage": 1.02
+          "percentage": 0.89
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
           "size": 849,
-          "percentage": 0.32
+          "percentage": 0.28
         },
         {
           "name": "Dockerfile",
           "color": "#384d54",
           "size": 701,
-          "percentage": 0.26
+          "percentage": 0.23
         },
         {
           "name": "HTML",
           "color": "#e34c26",
           "size": 331,
-          "percentage": 0.12
+          "percentage": 0.11
         }
       ]
     },
@@ -183,7 +183,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-29T01:25:38Z",
+      "pushedAt": "2026-12-29T22:59:13Z",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -1103,14 +1103,14 @@
     }
   ],
   "contributions": {
-    "totalContributions": 511,
-    "totalCommitContributions": 468,
+    "totalContributions": 515,
+    "totalCommitContributions": 470,
     "totalIssueContributions": 0,
-    "totalPullRequestContributions": 13,
+    "totalPullRequestContributions": 15,
     "totalPullRequestReviewContributions": 0,
     "totalRepositoryContributions": 30,
     "restrictedContributionsCount": 0,
-    "activeDays": 85,
+    "activeDays": 86,
     "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
@@ -3898,10 +3898,17 @@
           },
           {
             "date": "2026-12-30",
+            "contributionCount": 4,
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
+            "weekday": 3
+          },
+          {
+            "date": "2026-12-31",
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "color": "#ebedf0",
-            "weekday": 3
+            "weekday": 4
           }
         ]
       }
@@ -6478,10 +6485,17 @@
       },
       {
         "date": "2026-12-30",
+        "contributionCount": 4,
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-31",
         "contributionCount": 0,
         "contributionLevel": "NONE",
         "color": "#ebedf0",
-        "weekday": 3
+        "weekday": 4
       }
     ]
   }
