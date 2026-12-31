@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:11:55.410Z",
+  "fetchedAt": "2026-12-31T23:03:22.849Z",
   "user": {
     "login": "manishchandraraturi",
     "name": "Manish Chandra Raturi",
@@ -13,50 +13,50 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 6448319,
-      "percentage": 41.97
+      "size": 6577586,
+      "percentage": 42.4
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 2811067,
-      "percentage": 18.3
+      "size": 2819417,
+      "percentage": 18.17
     },
     {
       "name": "Jupyter Notebook",
       "color": "#DA5B0B",
       "size": 2354875,
-      "percentage": 15.33
+      "percentage": 15.18
     },
     {
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 1585248,
-      "percentage": 10.32
+      "percentage": 10.22
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 964419,
-      "percentage": 6.28
+      "size": 978267,
+      "percentage": 6.31
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 607471,
-      "percentage": 3.95
+      "percentage": 3.92
     },
     {
       "name": "CSS",
       "color": "#663399",
       "size": 339047,
-      "percentage": 2.21
+      "percentage": 2.19
     },
     {
       "name": "GDScript",
       "color": "#355570",
       "size": 173038,
-      "percentage": 1.13
+      "percentage": 1.12
     },
     {
       "name": "Shell",
@@ -80,7 +80,7 @@
       "name": "PowerShell",
       "color": "#012456",
       "size": 5399,
-      "percentage": 0.04
+      "percentage": 0.03
     },
     {
       "name": "Batchfile",
@@ -121,7 +121,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-30T20:03:17Z",
+      "pushedAt": "2026-12-31T20:24:25Z",
       "primaryLanguage": null,
       "languages": []
     },
@@ -132,7 +132,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-30T13:53:46Z",
+      "pushedAt": "2026-12-31T13:23:00Z",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -141,38 +141,38 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "size": 239127,
-          "percentage": 77.93
+          "size": 247477,
+          "percentage": 54
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "size": 63122,
-          "percentage": 20.57
+          "size": 192389,
+          "percentage": 41.98
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "size": 14697,
+          "percentage": 3.21
         },
         {
           "name": "CSS",
           "color": "#663399",
           "size": 2727,
-          "percentage": 0.89
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "size": 849,
-          "percentage": 0.28
+          "percentage": 0.59
         },
         {
           "name": "Dockerfile",
           "color": "#384d54",
           "size": 701,
-          "percentage": 0.23
+          "percentage": 0.15
         },
         {
           "name": "HTML",
           "color": "#e34c26",
           "size": 331,
-          "percentage": 0.11
+          "percentage": 0.07
         }
       ]
     },
@@ -183,7 +183,7 @@
       "stars": 0,
       "forks": 0,
       "isFork": false,
-      "pushedAt": "2026-12-29T22:59:13Z",
+      "pushedAt": "2026-12-30T23:11:59Z",
       "primaryLanguage": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -1103,14 +1103,14 @@
     }
   ],
   "contributions": {
-    "totalContributions": 515,
-    "totalCommitContributions": 470,
+    "totalContributions": 523,
+    "totalCommitContributions": 474,
     "totalIssueContributions": 0,
-    "totalPullRequestContributions": 15,
+    "totalPullRequestContributions": 19,
     "totalPullRequestReviewContributions": 0,
     "totalRepositoryContributions": 30,
     "restrictedContributionsCount": 0,
-    "activeDays": 86,
+    "activeDays": 87,
     "longestStreak": 64,
     "busiestDay": {
       "date": "2026-11-28",
@@ -3905,10 +3905,17 @@
           },
           {
             "date": "2026-12-31",
+            "contributionCount": 8,
+            "contributionLevel": "FIRST_QUARTILE",
+            "color": "#9be9a8",
+            "weekday": 4
+          },
+          {
+            "date": "2027-01-01",
             "contributionCount": 0,
             "contributionLevel": "NONE",
             "color": "#ebedf0",
-            "weekday": 4
+            "weekday": 5
           }
         ]
       }
@@ -6492,10 +6499,17 @@
       },
       {
         "date": "2026-12-31",
+        "contributionCount": 8,
+        "contributionLevel": "FIRST_QUARTILE",
+        "color": "#9be9a8",
+        "weekday": 4
+      },
+      {
+        "date": "2027-01-01",
         "contributionCount": 0,
         "contributionLevel": "NONE",
         "color": "#ebedf0",
-        "weekday": 4
+        "weekday": 5
       }
     ]
   }
